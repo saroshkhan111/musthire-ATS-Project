@@ -1,0 +1,34 @@
+{
+    "users": [
+        {
+            "username": "test_ca",
+            "email": "test_ca@musthire.com",
+            "role": "candidate",
+            "password": "Must1234",
+            "role_id": 4
+        },
+        {
+            "username": "test_hr",
+            "email": "test_hr@musthire.com",
+            "role": "hr",
+            "password": "Must1234",
+            "role_id": 2
+        },
+        {
+            "username": "test_ad",
+            "email": "test_ad@musthire.com",
+            "role": "admin",
+            "password": "Must1234",
+            "role_id": 1
+        },
+        {
+            "username": "test_ma",
+            "email": "test_ma@musthire.com",
+            "role": "manager",
+            "password": "Must1234",
+            "role_id": 3
+        }
+    ]
+}
+
+

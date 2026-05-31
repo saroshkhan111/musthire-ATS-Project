@@ -1,0 +1,300 @@
+{
+  "permissions": [
+    {
+      "module": "Dashboard",
+      "feature": "Recruiter Analytics",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "Job-Wise Analytics",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "Summary Analytics",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "KPIs Analytics",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "Recruiters Performance",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "Recruitment Analytics",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "Month-wise Stats",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "Top Jobs (Filtered)",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "Hiring Funnel (Filtered)",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "HR Dashboard (Top Jobs, Stats, Funnel, Recent Apps)",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Dashboard",
+      "feature": "Admin Dashboard",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Browse / Search Jobs",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Job Detail",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Active Job Titles",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Job AI Interview Questions (View)",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Create Job",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Update Job",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Update Job Status",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Update AI Interview Questions",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "Delete Job",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Jobs",
+      "feature": "AI Generate Job Description",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Applications List",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Application Detail",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Status History",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Interviews by Application",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Add Remarks (Status)",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Patch Application",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Create Application",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Update Application (PUT)",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Update Application Status (PATCH)",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Reprocess Scores",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Applications",
+      "feature": "Delete Application",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Candidates",
+      "feature": "Candidates List",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Candidates",
+      "feature": "Candidate Detail",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Candidates",
+      "feature": "Resume (Extracted Data)",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Candidates",
+      "feature": "Update Candidate",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Candidates",
+      "feature": "Soft-Delete Candidate",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Candidates",
+      "feature": "Create Candidate",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Candidates",
+      "feature": "Delete Candidate (Hard)",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Interviews",
+      "feature": "Interviews List",
+      "roles": ["admin", "manager", "hr"],
+      "notes": "Manager and HR now have the same access level - can see all interviews"
+    },
+    {
+      "module": "Interviews",
+      "feature": "Interview Detail",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Interviews",
+      "feature": "Status History",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Interviews",
+      "feature": "Remarks",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Interviews",
+      "feature": "Create Interview",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Interviews",
+      "feature": "Update Interview",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Interviews",
+      "feature": "Delete Interview",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "AI Interview",
+      "feature": "Random Questions",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "AI Interview",
+      "feature": "View Scores",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "AI Interview",
+      "feature": "Mark AI Interview",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Auth",
+      "feature": "Send HR Invitation",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Auth",
+      "feature": "View All Users",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Auth",
+      "feature": "Create User",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Auth",
+      "feature": "Update User",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Auth",
+      "feature": "Delete User",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Auth",
+      "feature": "View Single User (Admin)",
+      "roles": ["admin"]
+    },
+    {
+      "module": "Departments",
+      "feature": "CRUD Departments",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Categories",
+      "feature": "Create / Update / Delete",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Categories",
+      "feature": "View Categories",
+      "roles": ["admin", "manager", "hr"]
+    },
+    {
+      "module": "Automations",
+      "feature": "Upload Resume (AI)",
+      "roles": ["admin", "manager", "hr"]
+    }
+  ]
+}
